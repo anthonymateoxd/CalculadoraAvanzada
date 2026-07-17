@@ -1,0 +1,12 @@
+{
+  "name": "Java Maven - Calculadora Avanzada",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "postCreateCommand": "mvn test",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
